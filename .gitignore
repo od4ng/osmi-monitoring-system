@@ -1,0 +1,28 @@
+    # Uploads
+uploads/
+
+# Database Backups
+*.sql
+*.zip
+
+# Logs
+*.log
+cron/logs/
+
+# Composer
+vendor/
+
+# Environment / Config
+.env
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# IDE Files
+.vscode/
+.idea/
+
+# Temporary Files
+*.tmp
+*.bak
